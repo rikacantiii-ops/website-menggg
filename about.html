@@ -1,0 +1,560 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Menggg ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #edf0e5;
+    color: #344c3b;
+    overflow-x: hidden;
+}
+
+.page {
+    min-height: 100vh;
+    display: none;
+    padding: 45px 20px;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    animation: muncul .8s ease;
+}
+
+.page.active {
+    display: flex;
+}
+
+@keyframes muncul {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.container {
+    max-width: 680px;
+    width: 100%;
+    margin: auto;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 4px;
+    color: #84977d;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 7vw, 60px);
+    margin-bottom: 20px;
+    color: #36523d;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 6vw, 42px);
+    margin-bottom: 22px;
+    color: #36523d;
+}
+
+p {
+    font-size: 14px;
+    line-height: 2;
+}
+
+.card {
+    background: #fffdf5;
+    padding: 30px;
+    border-radius: 22px;
+    box-shadow: 0 12px 35px #344c3b12;
+    margin: 22px 0;
+    line-height: 2;
+}
+
+.name {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: #557459;
+    margin: 15px 0;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    background: #47684d;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 30px;
+    margin-top: 28px;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    transition: .3s;
+    box-shadow: 0 5px 15px #344c3b20;
+}
+
+.btn:hover {
+    background: #263f2d;
+    transform: translateY(-4px);
+}
+
+.small {
+    font-size: 12px;
+    color: #81907b;
+}
+
+.decoration {
+    font-size: 28px;
+    margin: 20px;
+}
+
+.hero {
+    background: linear-gradient(145deg,#dce6d6,#f7f3e7);
+}
+
+.photo {
+    width: min(280px, 80%);
+    height: 350px;
+    object-fit: cover;
+    border: 9px solid #fffdf5;
+    border-radius: 15px;
+    transform: rotate(-2deg);
+    box-shadow: 0 10px 30px #344c3b25;
+    margin: 15px;
+}
+
+.photo-caption {
+    font-size: 11px;
+    color: #8b9884;
+    margin-top: 10px;
+}
+
+.highlight {
+    color: #67846a;
+    font-weight: 600;
+}
+
+.quote {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 22px;
+    color: #557459;
+    padding: 20px;
+}
+
+footer {
+    font-size: 11px;
+    color: #899583;
+    margin-top: 35px;
+}
+
+.page-number {
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+    color: #84977d;
+}
+
+@media(max-width:480px) {
+    .card {
+        padding: 23px;
+    }
+
+    .photo {
+        height: 310px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HALAMAN 1 -->
+<section class="page active hero" id="page1">
+<div class="container">
+
+    <div class="decoration">♡ ✦ ♡</div>
+
+    <div class="eyebrow">WELCOME TO MY LITTLE WORLD</div>
+
+    <h1>Let Me<br>Introduce Myself!</h1>
+
+    <div class="card">
+
+        <p>HELLOOO EVERYONEEEE!!</p>
+
+        <div class="name">I'm Rika.</div>
+
+        <p>
+        Seorang cewek dengan tingkat ke-anxious-an
+        yang kadang tidak masuk akal WKWKWK.
+
+        Lelet? YES.
+        Ceroboh? BANGET.
+        Clumsy? JELAS.
+        Oon? KADANG-KADANG.
+        Gila? SEDIKIT.
+        Kepoan? JANGAN DITANYA.
+        Heboh? SUDAH PASTI.
+
+        Tapi tenanggg, aku juga baik hati,
+        penyayang, perhatian, dan tentunya
+        punya pesona yang tidak semua orang <punya class="wkwk"></punya>
+
+        <br><br>
+        Intinya, aku ini paket lengkap.
+        Tinggal terima saja kehadiranku.
+        HAHAHAHAHA.
+        </p>
+
+    </div>
+
+    <h2>Aku punya temennn lucuu bangettt...</h2>
+
+    <p>Namanya adalahhhhhhh........</p>
+
+    <button class="btn" onclick="nextPage(2)">
+        SIAPAAA TU? CLICK HERE ♡
+    </button>
+
+</div>
+</section>
+
+
+<!-- HALAMAN 2 -->
+<section class="page" id="page2">
+<div class="container">
+
+    <div class="page-number">02 — THE MAIN CHARACTER</div>
+
+    <div class="eyebrow">SOMEONE I WANT YOU TO KNOW</div>
+
+    <h2>TA-DAAAAA!!</h2>
+
+    <div class="photo-caption">
+        One of my favorite humans ♡
+    </div>
+
+    <div class="name">Hilma Kamilia Nor Aini</div>
+
+    <p class="highlight">Alias MENGGGGG!!</p>
+
+    <div class="card">
+        <p>
+        Dia itu avoidant, but kadang juga anxious.
+        ga kaya gw sih HAHAHA.
+        Tergantung mood mungkin yaaa?
+
+        Suka warna hijau, suka gigit,
+        suka apalagiiii yaaa?
+
+        AH BANYAK DAH WKWKWK.
+
+        Tapi tau ga?
+        Ada sesuatu dari vibes-nya yang bikin gw sukaaa.
+
+        Se-avoidant apa pun dia,
+        dia tetap jadi pendengar terbaik.
+
+        Tapi sayangnya tidak dengan responnya.
+        WKWKWKWK.
+
+        Gapapa siiiii,
+        tetap gw anggap sodarakuuu ko.
+        </p>
+    </div>
+
+    <button class="btn" onclick="nextPage(3)">
+        NEXTTT, CERITA LAGI YUK ♡
+    </button>
+
+</div>
+</section>
+
+
+<!-- HALAMAN 3 -->
+<section class="page hero" id="page3">
+<div class="container">
+
+    <div class="page-number">03 — HER LITTLE WORLD</div>
+
+    <div class="eyebrow">A LITTLE INFORMATION ABOUT HER</div>
+
+    <h2>Let's Talk About Menggg!</h2>
+
+    <div class="card">
+
+        <p>
+        Nama: <b>Hilma Kamilia Nor Aini</b><br>
+        Nama panggilan: <b>Menggg</b><br>
+        Tempat lahir: <b>Pamekasan</b><br>
+        Tanggal lahir: <b>18 Mei 2010</b><br>
+        Berat badan: <b>42 kg</b><br>
+        Tinggi badan: <b>Berapa yaaa? LUPA WKWK.</b><br>
+        Asal: <b>Badungan, Kec. Pakong</b>
+        </p>
+
+    </div>
+
+    <div class="card">
+        <p>
+        Orang Badungan, Kecamatan Pakong.
+        JAUH BETTT kalau mau main ke sana.
+
+        Tapi tenanggg, gw usahain main kok.
+        Masa iya punya temen jauh dikit langsung nyerah?
+        WKWKWK.
+
+        Terus dia itu rada anu...
+        apasih namanya?
+
+        Gampang jijik,
+        Gampang nutup hidung kalau ada bau-bauan
+        yang menurut gw biasa aja,
+        tapi menurut dia kayaknya luar biasa.
+
+        <br><br>
+        🗿🗿🗿
+
+        Apalagiiii yaaa?
+        Gatau ah, banyak banget yang bisa diceritain
+        tentang manusia satu ini.
+        </p>
+    </div>
+
+    <div class="quote">
+        "Gw minim temen, sekali ada temen gw musuhin."
+    </div>
+
+    <p>
+    Satu kalimat dari dia yang masih gw inget.
+    Dan menurut gw, kalimat itu sudah cukup
+    menjelaskan sedikit tentang dirinya.
+    </p>
+
+    <div class="card">
+        <p>
+        Kalau ngomongin sikapnya?
+
+        Gw juga kadang bingung mau mendeskripsikannya.
+
+        Mau dibilang ga peduli,
+        nyatanya dia peduli.
+
+        Mau dibilang lemah lembut,
+        tapi kalau ngomong kadang nyelekit.
+
+        Aduhhhh MENGGGG,
+        kamu ini penuh teka-teki sekaliii.
+        HAHAHA.
+        </p>
+    </div>
+
+    <button class="btn" onclick="nextPage(4)">
+        LANJUTTTT, ADA CERITA KITA ♡
+    </button>
+
+</div>
+</section>
+
+
+<!-- HALAMAN 4 -->
+<section class="page" id="page4">
+<div class="container">
+
+    <div class="page-number">04 — TWO DIFFERENT GIRLS</div>
+
+    <div class="eyebrow">OUR LITTLE STORY</div>
+
+    <h2>About Us.</h2>
+
+    <div class="card">
+
+        <p>
+        Kita adalah dua cewek yang berbeda
+        dalam sikap, sifat, dan hampir segalanya.
+
+        <br><br>
+
+        Gw yang heboh, dia yang anteng.<br>
+        Gw yang banyak omong, dia yang cuma dengerin.<br>
+        Gw yang sering ngandelin ego,
+        dia yang banyak ngalah.<br>
+        (TAPI KADANG DIA JUGA EGO YA WKWK.)
+
+        <br><br>
+
+        Gw yang sering melakukan kesalahan,
+        dia yang kadang mengingatkan.
+
+        Gw yang kadang ga sadar sama sikap sendiri,
+        dia yang terkadang lebih dulu memahami.
+
+        <br><br>
+
+        Gatau ahhh...
+
+        Terlalu baik ga siii?
+        Sesabar ituuu menghadapi manusia
+        serandom gw ini.
+
+        </p>
+
+    </div>
+
+    <div class="quote">
+        Different personalities,<br>
+        but somehow we make a good story.
+    </div>
+
+    <div class="card">
+        <p>
+        Mungkin kita nggak selalu sepemikiran,
+        nggak selalu punya cara yang sama
+        dalam menghadapi sesuatu.
+
+        Kadang ada salah paham,
+        kadang ada diam-diaman,
+        kadang ada sikap yang bikin kesel.
+
+        Tapi yaaa begitulah pertemanan.
+
+        ga harus selalu sama untuk bisa saling berarti.
+        </p>
+    </div>
+
+    <h2>Ahhh, sayang banget gw ke luu!</h2>
+
+    <p>
+    Besprennnnnn HAHAHAHA.
+    (ILFEEL NIH KAYAKNYA DIA BACANYA).
+    </p>
+
+    <button class="btn" onclick="nextPage(5)">
+        ONE LAST THING FOR YOUUU ♡
+    </button>
+
+</div>
+</section>
+
+
+<!-- HALAMAN 5 -->
+<section class="page hero" id="page5">
+<div class="container">
+
+    <div class="page-number">05 — A LITTLE THANK YOU</div>
+
+    <div class="decoration">♡ ♡ ♡</div>
+
+    <h1>Thank You,<br>Menggg.</h1>
+
+    <div class="card">
+
+        <p>
+        Makasiiii yaaa uda mau temenan sama gw
+        yang kaya gini.
+
+        Makasiii buat segalanyaaaa.
+
+        Makasih sudah mau menerima
+        segala keanehan, kehebohan,
+        kecerobohan, dan segala tingkah
+        random gw selama ini.
+
+        Makasih sudah mau mendengarkan
+        cerita-cerita gw yang kadang gaada habisnya.
+
+        Makasih buat setiap nasihat,
+        perhatian, candaan, dan hal-hal kecil
+        yang mungkin ga selalu gw sadari.
+
+        <br><br>
+
+        Gw ga tahu ke depannya
+        cerita kita bakal seperti apa.
+
+        Tapi satu hal yang perlu lu tahu,
+        gw seneng pernah dan masih bisa
+        punya temen kaya lu.
+
+        Karena aset termahal adalah temen rasa keluarga
+
+        <br><br>
+
+        Tetap jadi Mengg yang gw kenal yaaa.
+
+        Semoga hal-hal baik selalu datang
+        ke kehidupan lu.
+
+        Semoga semua urusan lu dimudahkan,
+        impian lu tercapai,
+        dan lu selalu dikelilingi orang-orang
+        yang tulus.
+
+        <br><br>
+
+        Jangan lupa bahagia, Menggg!
+
+        </p>
+
+    </div>
+
+    <h2>Love you, my Menggg! ♡</h2>
+
+    <p>
+    From your chaotic friend,<br>
+    <b>RIKAAAA.</b>
+    </p>
+
+    <div class="decoration">🌷 ♡ 🌷</div>
+
+    <button class="btn" onclick="nextPage(1)">
+        BACK TO THE BEGINNING ↺
+    </button>
+
+    <footer>
+        A little website, a lot of memories.
+        <br>Made specially for Hilma.
+    </footer>
+
+</div>
+</section>
+
+
+<script>
+function nextPage(number) {
+
+    document.querySelectorAll('.page').forEach(page => {
+        page.classList.remove('active');
+    });
+
+    document.getElementById('page' + number)
+        .classList.add('active');
+
+    window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+    });
+}
+</script>
+
+</body>
+</html>
